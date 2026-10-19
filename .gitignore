@@ -1,0 +1,9 @@
+.godot/
+.import/
+android/build/
+build/
+*.apk
+*.aab
+*.zip
+export_presets.cfg
+.DS_Store
