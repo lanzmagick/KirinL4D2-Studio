@@ -14,3 +14,8 @@
 6. ZIP export dengan addon validator; pengujian di L4D2.
 
 **Tidak termasuk dalam skop:** fail VPK serta pengedaran model/tekstur berhak cipta tanpa kebenaran.
+
+
+## Kemas kini Studio v0.2
+
+Pemeriksa mesh/surface/vertex/triangle/skeleton/bone, orbit, zoom dan UI portrait-first sudah dikod. Belum disahkan runtime Android. Seterusnya ialah uji di Godot, sokongan pemilih fail Android SAF dan sambungan native validator dari Engine.
